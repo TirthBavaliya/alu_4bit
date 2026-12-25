@@ -1,4 +1,4 @@
-# 🔷 RTL to GDS-II: 4-bit ALU
+#  RTL to GDS-II: 4-bit ALU
 
 ## 📌 Project Overview
 This project implements a **4-bit Arithmetic Logic Unit (ALU)** using Verilog and performs the complete **RTL to GDS-II flow** using Synopsys tools.
@@ -11,7 +11,7 @@ The ALU supports the following operations:
 
 ---
 
-## 🎯 Problem Statement
+## Problem Statement
 - Implement a **4-bit ALU** using Verilog HDL  
 - Perform RTL → GDS-II flow  
 - Constraints:
@@ -20,7 +20,7 @@ The ALU supports the following operations:
 
 ---
 
-## ⚙️ Supported Operations
+##  Supported Operations
 
 | Select Line | Operation |
 |------------|----------|
@@ -196,7 +196,7 @@ pow2_3bit/
 ```
 ---
 
-## 🧠 Key Learnings
+##  Key Learnings
 
 - RTL modelling using Verilog HDL  
 - Logic synthesis using Design Compiler  
